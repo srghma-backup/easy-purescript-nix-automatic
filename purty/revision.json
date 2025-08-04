@@ -1,0 +1,11 @@
+{
+  "version": "7.0.0",
+  "linux": {
+    "url": "https://dl.bintray.com/joneshf/generic/purty-7.0.0-linux.tar.gz",
+    "sha256": "17fzdfiws4wmhbj2q5mf5cadbsnp7ag2bf12y3awfvvmajh5ddjh"
+  },
+  "mac": {
+    "url": "https://dl.bintray.com/joneshf/generic/purty-7.0.0-osx.tar.gz",
+    "sha256": "0ci72ijx6m43fy61cwkkyxp4prxhwrrnbh5myr3sva97cqvm6bj8"
+  }
+}
